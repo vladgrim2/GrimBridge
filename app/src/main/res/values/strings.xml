@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">GrimBridge</string>
+    <string name="app_name_tv">GrimBridge</string>
+    <string name="app_description">GrimBridge by VladGrim. WARP, AmneziaWG, MASQUE, Xray connectivity client with DPI adaptation.</string>
+    <string name="app_author_name">VladGrim</string>
+    <string name="app_author_contact">app.vladgrim.grimbridge</string>
+    <string name="app_copyright">Copyright (c) 2026 VladGrim</string>
+    <string name="start_vpn">Start GrimBridge VPN</string>
+    <string name="stop_vpn">Stop GrimBridge VPN</string>
+    <string name="vpn_channel_name">GrimBridge VPN Status</string>
+</resources>
