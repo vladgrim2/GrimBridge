@@ -78,7 +78,52 @@ def palette(index):
     }
 
 
-PALETTES = [palette(i) for i in range(HUE_COUNT)]
+
+CUSTOM_THEMES = [
+    ("light_gold", "LightGold", "Белая · Янтарь", True, "#F4F5F7", "#FFFFFF", "#E2E8F0", "#D97706", "#FFFFFF", "#0F172A", "#475569", "#64748B", "#CBD5E1"),
+    ("light_blue", "LightBlue", "Белая · Кобальт", True, "#F4F5F7", "#FFFFFF", "#E2E8F0", "#2563EB", "#FFFFFF", "#0F172A", "#475569", "#64748B", "#CBD5E1"),
+    ("light_emerald", "LightEmerald", "Белая · Изумруд", True, "#F4F5F7", "#FFFFFF", "#E2E8F0", "#059669", "#FFFFFF", "#0F172A", "#475569", "#64748B", "#CBD5E1"),
+    ("light_violet", "LightViolet", "Белая · Фиолет", True, "#F4F5F7", "#FFFFFF", "#E2E8F0", "#7C3AED", "#FFFFFF", "#0F172A", "#475569", "#64748B", "#CBD5E1"),
+    ("midnight_gold", "MidnightGold", "Полночь · Золото", False, "#0B1120", "#151E32", "#24324D", "#EAB308", "#000000", "#F8FAFC", "#94A3B8", "#64748B", "#24324D"),
+    ("midnight_cyan", "MidnightCyan", "Полночь · Неон", False, "#0B1120", "#151E32", "#24324D", "#38BDF8", "#0B1120", "#F8FAFC", "#94A3B8", "#64748B", "#24324D"),
+    ("graphite_emerald", "GraphiteEmerald", "Графит · Изумруд", False, "#121215", "#1C1C21", "#2E2E36", "#10B981", "#000000", "#F4F4F5", "#A1A1AA", "#71717A", "#2E2E36"),
+    ("graphite_rose", "GraphiteRose", "Графит · Рубин", False, "#121215", "#1C1C21", "#2E2E36", "#F43F5E", "#FFFFFF", "#F4F4F5", "#A1A1AA", "#71717A", "#2E2E36"),
+]
+
+def custom_palette(key, style_name, title, is_light, bg, card, stroke, accent, accent_on, t_title, t_val, t_hint, sep):
+    return {
+        "key": key,
+        "style": style_name,
+        "title": title,
+        "is_light": is_light,
+        "bg_top": bg, "bg_mid": bg, "bg_bot": bg,
+        "accent": accent,
+        "accent_dim": "#26" + accent.lstrip("#"),
+        "accent_on": accent_on,
+        "card_fill": card,
+        "card_stroke": stroke,
+        "separator": sep,
+        "group_from": accent,
+        "group_to": accent,
+        "text_title": t_title,
+        "text_value": t_val,
+        "text_hint": t_hint,
+        "switch_on": accent,
+        "switch_off": "#CBD5E1" if is_light else "#262626",
+        "thumb_on": accent_on,
+        "thumb_off": "#64748B" if is_light else "#A1A1AA",
+        "icon_tint": accent,
+        "field_fill": card,
+        "field_stroke": stroke,
+        "focus_fill": "#26" + accent.lstrip("#"),
+        "focus_stroke": accent,
+        "dialog_fill": card,
+    }
+
+PALETTES = [dict(palette(i), style="Hue%d" % i, is_light=False) for i in range(HUE_COUNT)] + [
+    custom_palette(*c) for c in CUSTOM_THEMES
+]
+
 
 # (имя атрибута темы, ключ палитры). Фигуры читают значения только отсюда.
 ATTR_MAP = [
@@ -224,8 +269,11 @@ def themes():
     out = [HEAD, WARN, '<resources xmlns:android="http://schemas.android.com/apk/res/android">\n']
     for i, p in enumerate(PALETTES):
         key = p["key"]
-        style = "Hue%d" % i
+        style = p["style"]
         out.append('\n    <style name="Theme.Nova.Settings.%s" parent="Theme.Nova.Settings">\n' % style)
+        if p.get("is_light"):
+            out.append('        <item name="android:windowLightStatusBar">true</item>\n')
+            out.append('        <item name="android:windowLightNavigationBar">true</item>\n')
         # Диалоги в коде платформенные (`android.app.AlertDialog`): имя пишется
         # дважды, без префикса его читает AppCompat, с `android:` — фреймворк.
         out.append('        <item name="android:alertDialogTheme">@style/Theme.Nova.Dialog.%s</item>\n' % style)
@@ -241,7 +289,7 @@ def themes():
         out.append("    </style>\n")
     for i, p in enumerate(PALETTES):
         key = p["key"]
-        style = "Hue%d" % i
+        style = p["style"]
         out.append('\n    <style name="Theme.Nova.Dialog.%s" parent="android:Theme.Material.Dialog.Alert">\n' % style)
         out.append('        <item name="android:windowBackground">@drawable/bg_nova_dialog</item>\n')
         out.append('        <item name="android:textColorPrimary">@color/nova_%s_text_title</item>\n' % key)
@@ -267,7 +315,7 @@ def themes():
         out.append("    </style>\n")
     for i, p in enumerate(PALETTES):
         key = p["key"]
-        style = "Hue%d" % i
+        style = p["style"]
         out.append('\n    <style name="Widget.Nova.DialogButton.%s" '
                    'parent="android:Widget.Material.Button.Borderless">\n' % style)
         out.append('        <item name="android:background">@drawable/bg_nova_dialog_button</item>\n')
@@ -315,8 +363,18 @@ def kotlin():
     lines += ["        R.style.Theme_Nova_Settings_Hue%d," % i for i in range(HUE_COUNT)]
     lines += ["    )", "", "    /** Акцент темы по номеру — тот же, что в `values/colors_nova_themes.xml`. */",
               "    val ACCENTS: IntArray = intArrayOf("]
-    for p in PALETTES:
+    for p in PALETTES[:HUE_COUNT]:
         lines.append("        0xFF%s.toInt()," % p["accent"].lstrip("#"))
+    lines += ["    )", "", "    val CUSTOM_STYLES: Map<String, Int> = mapOf("]
+    for c in CUSTOM_THEMES:
+        lines.append('        "%s" to R.style.Theme_Nova_Settings_%s,' % (c[0], c[1]))
+    lines += ["    )", "", "    val CUSTOM_ACCENTS: Map<String, Int> = mapOf("]
+    for c in CUSTOM_THEMES:
+        lines.append('        "%s" to 0xFF%s.toInt(),' % (c[0], c[7].lstrip("#")))
+    lines += ["    )", "", "    val LIGHT_KEYS: Set<String> = setOf("]
+    for c in CUSTOM_THEMES:
+        if c[3]:
+            lines.append('        "%s",' % c[0])
     lines += ["    )", "}", ""]
     return "\n".join(lines)
 

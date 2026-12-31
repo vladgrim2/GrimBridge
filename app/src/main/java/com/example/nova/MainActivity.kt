@@ -761,11 +761,12 @@ class MainActivity : AppCompatActivity() {
         clientData.setPromptedNotificationPermission(true)
     }
 
+    private var appliedMainThemeKey: String = ""
+
     override fun onCreate(savedInstanceState: Bundle?) {
-        // Язык интерфейса — до `super.onCreate`: главный экран не зовёт
-        // `NovaTheme.apply` (его тема — из манифеста), а подключение обязано успеть
-        // до события «экран создан», иначе смена языка этот экран не увидит.
         NovaLanguage.install(this)
+        appliedMainThemeKey = NovaTheme.current(this)
+        setTheme(NovaTheme.optionFor(appliedMainThemeKey).styleRes)
         super.onCreate(savedInstanceState)
         // Диагностическая сборка уводит на экран самодиагностики: на устройстве,
         // где главный экран не открывается, дальше идти незачем. В обычных
@@ -788,9 +789,15 @@ class MainActivity : AppCompatActivity() {
         androidx.core.view.WindowCompat.setDecorFitsSystemWindows(window, false)
         window.statusBarColor = android.graphics.Color.TRANSPARENT
         window.navigationBarColor = android.graphics.Color.TRANSPARENT
+        val isLight = NovaTheme.isLightTheme(this)
+        androidx.core.view.WindowCompat.getInsetsController(window, window.decorView)?.apply {
+            isAppearanceLightStatusBars = isLight
+            isAppearanceLightNavigationBars = isLight
+        }
         
         setContentView(R.layout.activity_main)
         setupOrientationLayout()
+        applyMainThemePalette()
 
         ivBackgroundArt = findViewById(R.id.iv_background_art)
         // Новые узоры для погружения фона (BackdropRevealImageView): строятся в фоне.
@@ -1162,13 +1169,16 @@ class MainActivity : AppCompatActivity() {
         Thread({ NovaList.refreshInBackground(this, LogManager::log) }, "NovaListLaunch")
             .apply { isDaemon = true; start() }
         refreshInstallUpdateButton()
+        val accentColor = NovaTheme.color(this, R.attr.novaAccent)
+        val accentOn = NovaTheme.color(this, R.attr.novaAccentOn)
+        btnConnect.setTextColor(accentOn)
         btnConnect.setPillStyle(
-            fillColor = Color.argb(255, 234, 179, 8),
-            glowColor = Color.argb(180, 234, 179, 8),
-            highlightColor = Color.argb(255, 250, 204, 21),
-            insetX = 12f,
-            insetY = 10f,
-            blurRadius = 9f,
+            fillColor = accentColor,
+            glowColor = accentColor,
+            highlightColor = accentColor,
+            insetX = 6f,
+            insetY = 4f,
+            blurRadius = 0f,
         )
         btnConnect.setOnTouchListener { _, event ->
             when (event.actionMasked) {
@@ -1767,6 +1777,10 @@ class MainActivity : AppCompatActivity() {
     
     override fun onResume() {
         super.onResume()
+        if (NovaTheme.current(this) != appliedMainThemeKey) {
+            recreate()
+            return
+        }
         isActivityResumed = true
         resumeBackdropAnimation()
         refreshImportedProfilesField()
@@ -2985,9 +2999,40 @@ class MainActivity : AppCompatActivity() {
     private val languageListener = NovaLanguage.Listener { renderLanguageBadge() }
 
     /** «🌍 RU» / «🌍 EN»: планета и код выбранного языка. */
+    private fun applyMainThemePalette() {
+        val screenBg = NovaTheme.color(this, R.attr.novaScreenTop)
+        val cardBg = NovaTheme.color(this, R.attr.novaCardFill)
+        val cardStroke = NovaTheme.color(this, R.attr.novaCardStroke)
+        val titleColor = NovaTheme.color(this, R.attr.novaTextTitle)
+        val valueColor = NovaTheme.color(this, R.attr.novaTextValue)
+        val hintColor = NovaTheme.color(this, R.attr.novaTextHint)
+        val accentColor = NovaTheme.color(this, R.attr.novaAccent)
+        val d = resources.displayMetrics.density
+
+        mainRoot.setBackgroundColor(screenBg)
+        fun cardDrawable(radiusDp: Float = 14f) = android.graphics.drawable.GradientDrawable().apply {
+            setColor(cardBg)
+            cornerRadius = radiusDp * d
+            setStroke((1 * d).toInt(), cardStroke)
+        }
+        findViewById<View>(R.id.sv_exit_region_main)?.background = cardDrawable(16f)
+        findViewById<View>(R.id.graph_latency)?.background = cardDrawable(12f)
+        listOf(R.id.btn_settings, R.id.btn_language, R.id.btn_benchmark_routes).forEach { id ->
+            findViewById<TextView>(id)?.background = cardDrawable(12f)
+        }
+        findViewById<TextView>(R.id.tv_ip_address)?.setTextColor(valueColor)
+        findViewById<TextView>(R.id.tv_internet_label)?.apply {
+            setTextColor(titleColor)
+            setShadowLayer(0f, 0f, 0f, 0)
+        }
+        findViewById<TextView>(R.id.tv_version)?.setTextColor(hintColor)
+        findViewById<TextView>(R.id.tv_next_profile_caption)?.setTextColor(valueColor)
+        findViewById<TextView>(R.id.btn_benchmark_routes)?.setTextColor(accentColor)
+    }
+
     private fun runRouteSpeedTest(trigger: TextView) {
         trigger.isEnabled = false
-        trigger.text = "⏳ ..."
+        trigger.text = "..."
         Thread {
             data class RouteProbe(val label: String, val host: String, val port: Int, val radioId: Int)
             val probes = listOf(
@@ -3014,7 +3059,7 @@ class MainActivity : AppCompatActivity() {
             }
             runOnUiThread {
                 trigger.isEnabled = true
-                trigger.text = "⚡ Тест"
+                trigger.text = "Тест"
                 if (isFinishing || isDestroyed) return@runOnUiThread
                 val builder = android.app.AlertDialog.Builder(this)
                     .setTitle("Тест маршрутов")
@@ -3034,7 +3079,7 @@ class MainActivity : AppCompatActivity() {
     private fun renderLanguageBadge() {
         val badge = findViewById<TextView>(R.id.btn_language) ?: return
         val language = NovaLanguage.current(this)
-        badge.text = "🌍 ${language.badge}"
+        badge.text = language.badge
         badge.contentDescription = "Язык интерфейса: ${language.nativeName}"
     }
 

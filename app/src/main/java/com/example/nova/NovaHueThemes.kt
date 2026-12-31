@@ -143,4 +143,33 @@ internal object NovaHueThemes {
         0xFFE92046.toInt(),
         0xFFE92033.toInt(),
     )
+
+    val CUSTOM_STYLES: Map<String, Int> = mapOf(
+        "light_gold" to R.style.Theme_Nova_Settings_LightGold,
+        "light_blue" to R.style.Theme_Nova_Settings_LightBlue,
+        "light_emerald" to R.style.Theme_Nova_Settings_LightEmerald,
+        "light_violet" to R.style.Theme_Nova_Settings_LightViolet,
+        "midnight_gold" to R.style.Theme_Nova_Settings_MidnightGold,
+        "midnight_cyan" to R.style.Theme_Nova_Settings_MidnightCyan,
+        "graphite_emerald" to R.style.Theme_Nova_Settings_GraphiteEmerald,
+        "graphite_rose" to R.style.Theme_Nova_Settings_GraphiteRose,
+    )
+
+    val CUSTOM_ACCENTS: Map<String, Int> = mapOf(
+        "light_gold" to 0xFFD97706.toInt(),
+        "light_blue" to 0xFF2563EB.toInt(),
+        "light_emerald" to 0xFF059669.toInt(),
+        "light_violet" to 0xFF7C3AED.toInt(),
+        "midnight_gold" to 0xFFEAB308.toInt(),
+        "midnight_cyan" to 0xFF38BDF8.toInt(),
+        "graphite_emerald" to 0xFF10B981.toInt(),
+        "graphite_rose" to 0xFFF43F5E.toInt(),
+    )
+
+    val LIGHT_KEYS: Set<String> = setOf(
+        "light_gold",
+        "light_blue",
+        "light_emerald",
+        "light_violet",
+    )
 }

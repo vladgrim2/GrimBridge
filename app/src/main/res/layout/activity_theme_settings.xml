@@ -38,6 +38,44 @@
                 android:textSize="24sp"
                 android:textStyle="bold" />
 
+            <!-- Палитра и темы (Светлая / OLED / Полночь / Графит) -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:background="?attr/novaCardBackground"
+                android:orientation="vertical"
+                android:paddingLeft="10dp"
+                android:paddingTop="12dp"
+                android:paddingRight="10dp"
+                android:paddingBottom="10dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="4dp"
+                    android:text="Тема оформления"
+                    android:textColor="?attr/novaTextTitle"
+                    android:textSize="16sp"
+                    android:textStyle="bold" />
+
+                <TextView
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginLeft="4dp"
+                    android:layout_marginTop="2dp"
+                    android:layout_marginBottom="8dp"
+                    android:text="Выберите белую, OLED или кастомную палитру."
+                    android:textColor="?attr/novaTextHint"
+                    android:textSize="12sp" />
+
+                <GridLayout
+                    android:id="@+id/gl_custom_themes"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:columnCount="3" />
+            </LinearLayout>
+
             <!-- Фактуры -->
             <LinearLayout
                 android:layout_width="match_parent"

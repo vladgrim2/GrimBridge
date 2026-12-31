@@ -2307,6 +2307,302 @@
         <item name="novaDialogFill">@color/nova_hue63_dialog_fill</item>
     </style>
 
+    <style name="Theme.Nova.Settings.LightGold" parent="Theme.Nova.Settings">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:alertDialogTheme">@style/Theme.Nova.Dialog.LightGold</item>
+        <item name="alertDialogTheme">@style/Theme.Nova.Dialog.LightGold</item>
+        <item name="colorAccent">@color/nova_light_gold_accent</item>
+        <item name="android:colorAccent">@color/nova_light_gold_accent</item>
+        <item name="colorControlActivated">@color/nova_light_gold_accent</item>
+        <item name="android:colorControlActivated">@color/nova_light_gold_accent</item>
+        <item name="colorControlNormal">@color/nova_light_gold_text_value</item>
+        <item name="android:colorControlNormal">@color/nova_light_gold_text_value</item>
+        <item name="android:textColorHint">@color/nova_light_gold_text_hint</item>
+        <item name="novaFocusFill">@color/nova_light_gold_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_light_gold_focus_stroke</item>
+        <item name="novaAccent">@color/nova_light_gold_accent</item>
+        <item name="novaAccentDim">@color/nova_light_gold_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_light_gold_accent_on</item>
+        <item name="novaSeparator">@color/nova_light_gold_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_light_gold_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_light_gold_group_to</item>
+        <item name="novaTextTitle">@color/nova_light_gold_text_title</item>
+        <item name="novaTextValue">@color/nova_light_gold_text_value</item>
+        <item name="novaTextHint">@color/nova_light_gold_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_light_gold_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_light_gold_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_light_gold_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_light_gold_thumb_off</item>
+        <item name="novaIconTint">@color/nova_light_gold_icon_tint</item>
+        <item name="novaCardFill">@color/nova_light_gold_card_fill</item>
+        <item name="novaCardStroke">@color/nova_light_gold_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_light_gold_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_light_gold_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_light_gold_bg_top</item>
+        <item name="novaScreenMid">@color/nova_light_gold_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_light_gold_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_light_gold_dialog_fill</item>
+    </style>
+
+    <style name="Theme.Nova.Settings.LightBlue" parent="Theme.Nova.Settings">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:alertDialogTheme">@style/Theme.Nova.Dialog.LightBlue</item>
+        <item name="alertDialogTheme">@style/Theme.Nova.Dialog.LightBlue</item>
+        <item name="colorAccent">@color/nova_light_blue_accent</item>
+        <item name="android:colorAccent">@color/nova_light_blue_accent</item>
+        <item name="colorControlActivated">@color/nova_light_blue_accent</item>
+        <item name="android:colorControlActivated">@color/nova_light_blue_accent</item>
+        <item name="colorControlNormal">@color/nova_light_blue_text_value</item>
+        <item name="android:colorControlNormal">@color/nova_light_blue_text_value</item>
+        <item name="android:textColorHint">@color/nova_light_blue_text_hint</item>
+        <item name="novaFocusFill">@color/nova_light_blue_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_light_blue_focus_stroke</item>
+        <item name="novaAccent">@color/nova_light_blue_accent</item>
+        <item name="novaAccentDim">@color/nova_light_blue_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_light_blue_accent_on</item>
+        <item name="novaSeparator">@color/nova_light_blue_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_light_blue_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_light_blue_group_to</item>
+        <item name="novaTextTitle">@color/nova_light_blue_text_title</item>
+        <item name="novaTextValue">@color/nova_light_blue_text_value</item>
+        <item name="novaTextHint">@color/nova_light_blue_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_light_blue_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_light_blue_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_light_blue_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_light_blue_thumb_off</item>
+        <item name="novaIconTint">@color/nova_light_blue_icon_tint</item>
+        <item name="novaCardFill">@color/nova_light_blue_card_fill</item>
+        <item name="novaCardStroke">@color/nova_light_blue_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_light_blue_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_light_blue_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_light_blue_bg_top</item>
+        <item name="novaScreenMid">@color/nova_light_blue_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_light_blue_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_light_blue_dialog_fill</item>
+    </style>
+
+    <style name="Theme.Nova.Settings.LightEmerald" parent="Theme.Nova.Settings">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:alertDialogTheme">@style/Theme.Nova.Dialog.LightEmerald</item>
+        <item name="alertDialogTheme">@style/Theme.Nova.Dialog.LightEmerald</item>
+        <item name="colorAccent">@color/nova_light_emerald_accent</item>
+        <item name="android:colorAccent">@color/nova_light_emerald_accent</item>
+        <item name="colorControlActivated">@color/nova_light_emerald_accent</item>
+        <item name="android:colorControlActivated">@color/nova_light_emerald_accent</item>
+        <item name="colorControlNormal">@color/nova_light_emerald_text_value</item>
+        <item name="android:colorControlNormal">@color/nova_light_emerald_text_value</item>
+        <item name="android:textColorHint">@color/nova_light_emerald_text_hint</item>
+        <item name="novaFocusFill">@color/nova_light_emerald_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_light_emerald_focus_stroke</item>
+        <item name="novaAccent">@color/nova_light_emerald_accent</item>
+        <item name="novaAccentDim">@color/nova_light_emerald_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_light_emerald_accent_on</item>
+        <item name="novaSeparator">@color/nova_light_emerald_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_light_emerald_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_light_emerald_group_to</item>
+        <item name="novaTextTitle">@color/nova_light_emerald_text_title</item>
+        <item name="novaTextValue">@color/nova_light_emerald_text_value</item>
+        <item name="novaTextHint">@color/nova_light_emerald_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_light_emerald_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_light_emerald_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_light_emerald_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_light_emerald_thumb_off</item>
+        <item name="novaIconTint">@color/nova_light_emerald_icon_tint</item>
+        <item name="novaCardFill">@color/nova_light_emerald_card_fill</item>
+        <item name="novaCardStroke">@color/nova_light_emerald_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_light_emerald_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_light_emerald_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_light_emerald_bg_top</item>
+        <item name="novaScreenMid">@color/nova_light_emerald_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_light_emerald_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_light_emerald_dialog_fill</item>
+    </style>
+
+    <style name="Theme.Nova.Settings.LightViolet" parent="Theme.Nova.Settings">
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:alertDialogTheme">@style/Theme.Nova.Dialog.LightViolet</item>
+        <item name="alertDialogTheme">@style/Theme.Nova.Dialog.LightViolet</item>
+        <item name="colorAccent">@color/nova_light_violet_accent</item>
+        <item name="android:colorAccent">@color/nova_light_violet_accent</item>
+        <item name="colorControlActivated">@color/nova_light_violet_accent</item>
+        <item name="android:colorControlActivated">@color/nova_light_violet_accent</item>
+        <item name="colorControlNormal">@color/nova_light_violet_text_value</item>
+        <item name="android:colorControlNormal">@color/nova_light_violet_text_value</item>
+        <item name="android:textColorHint">@color/nova_light_violet_text_hint</item>
+        <item name="novaFocusFill">@color/nova_light_violet_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_light_violet_focus_stroke</item>
+        <item name="novaAccent">@color/nova_light_violet_accent</item>
+        <item name="novaAccentDim">@color/nova_light_violet_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_light_violet_accent_on</item>
+        <item name="novaSeparator">@color/nova_light_violet_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_light_violet_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_light_violet_group_to</item>
+        <item name="novaTextTitle">@color/nova_light_violet_text_title</item>
+        <item name="novaTextValue">@color/nova_light_violet_text_value</item>
+        <item name="novaTextHint">@color/nova_light_violet_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_light_violet_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_light_violet_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_light_violet_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_light_violet_thumb_off</item>
+        <item name="novaIconTint">@color/nova_light_violet_icon_tint</item>
+        <item name="novaCardFill">@color/nova_light_violet_card_fill</item>
+        <item name="novaCardStroke">@color/nova_light_violet_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_light_violet_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_light_violet_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_light_violet_bg_top</item>
+        <item name="novaScreenMid">@color/nova_light_violet_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_light_violet_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_light_violet_dialog_fill</item>
+    </style>
+
+    <style name="Theme.Nova.Settings.MidnightGold" parent="Theme.Nova.Settings">
+        <item name="android:alertDialogTheme">@style/Theme.Nova.Dialog.MidnightGold</item>
+        <item name="alertDialogTheme">@style/Theme.Nova.Dialog.MidnightGold</item>
+        <item name="colorAccent">@color/nova_midnight_gold_accent</item>
+        <item name="android:colorAccent">@color/nova_midnight_gold_accent</item>
+        <item name="colorControlActivated">@color/nova_midnight_gold_accent</item>
+        <item name="android:colorControlActivated">@color/nova_midnight_gold_accent</item>
+        <item name="colorControlNormal">@color/nova_midnight_gold_text_value</item>
+        <item name="android:colorControlNormal">@color/nova_midnight_gold_text_value</item>
+        <item name="android:textColorHint">@color/nova_midnight_gold_text_hint</item>
+        <item name="novaFocusFill">@color/nova_midnight_gold_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_midnight_gold_focus_stroke</item>
+        <item name="novaAccent">@color/nova_midnight_gold_accent</item>
+        <item name="novaAccentDim">@color/nova_midnight_gold_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_midnight_gold_accent_on</item>
+        <item name="novaSeparator">@color/nova_midnight_gold_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_midnight_gold_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_midnight_gold_group_to</item>
+        <item name="novaTextTitle">@color/nova_midnight_gold_text_title</item>
+        <item name="novaTextValue">@color/nova_midnight_gold_text_value</item>
+        <item name="novaTextHint">@color/nova_midnight_gold_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_midnight_gold_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_midnight_gold_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_midnight_gold_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_midnight_gold_thumb_off</item>
+        <item name="novaIconTint">@color/nova_midnight_gold_icon_tint</item>
+        <item name="novaCardFill">@color/nova_midnight_gold_card_fill</item>
+        <item name="novaCardStroke">@color/nova_midnight_gold_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_midnight_gold_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_midnight_gold_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_midnight_gold_bg_top</item>
+        <item name="novaScreenMid">@color/nova_midnight_gold_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_midnight_gold_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_midnight_gold_dialog_fill</item>
+    </style>
+
+    <style name="Theme.Nova.Settings.MidnightCyan" parent="Theme.Nova.Settings">
+        <item name="android:alertDialogTheme">@style/Theme.Nova.Dialog.MidnightCyan</item>
+        <item name="alertDialogTheme">@style/Theme.Nova.Dialog.MidnightCyan</item>
+        <item name="colorAccent">@color/nova_midnight_cyan_accent</item>
+        <item name="android:colorAccent">@color/nova_midnight_cyan_accent</item>
+        <item name="colorControlActivated">@color/nova_midnight_cyan_accent</item>
+        <item name="android:colorControlActivated">@color/nova_midnight_cyan_accent</item>
+        <item name="colorControlNormal">@color/nova_midnight_cyan_text_value</item>
+        <item name="android:colorControlNormal">@color/nova_midnight_cyan_text_value</item>
+        <item name="android:textColorHint">@color/nova_midnight_cyan_text_hint</item>
+        <item name="novaFocusFill">@color/nova_midnight_cyan_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_midnight_cyan_focus_stroke</item>
+        <item name="novaAccent">@color/nova_midnight_cyan_accent</item>
+        <item name="novaAccentDim">@color/nova_midnight_cyan_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_midnight_cyan_accent_on</item>
+        <item name="novaSeparator">@color/nova_midnight_cyan_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_midnight_cyan_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_midnight_cyan_group_to</item>
+        <item name="novaTextTitle">@color/nova_midnight_cyan_text_title</item>
+        <item name="novaTextValue">@color/nova_midnight_cyan_text_value</item>
+        <item name="novaTextHint">@color/nova_midnight_cyan_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_midnight_cyan_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_midnight_cyan_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_midnight_cyan_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_midnight_cyan_thumb_off</item>
+        <item name="novaIconTint">@color/nova_midnight_cyan_icon_tint</item>
+        <item name="novaCardFill">@color/nova_midnight_cyan_card_fill</item>
+        <item name="novaCardStroke">@color/nova_midnight_cyan_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_midnight_cyan_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_midnight_cyan_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_midnight_cyan_bg_top</item>
+        <item name="novaScreenMid">@color/nova_midnight_cyan_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_midnight_cyan_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_midnight_cyan_dialog_fill</item>
+    </style>
+
+    <style name="Theme.Nova.Settings.GraphiteEmerald" parent="Theme.Nova.Settings">
+        <item name="android:alertDialogTheme">@style/Theme.Nova.Dialog.GraphiteEmerald</item>
+        <item name="alertDialogTheme">@style/Theme.Nova.Dialog.GraphiteEmerald</item>
+        <item name="colorAccent">@color/nova_graphite_emerald_accent</item>
+        <item name="android:colorAccent">@color/nova_graphite_emerald_accent</item>
+        <item name="colorControlActivated">@color/nova_graphite_emerald_accent</item>
+        <item name="android:colorControlActivated">@color/nova_graphite_emerald_accent</item>
+        <item name="colorControlNormal">@color/nova_graphite_emerald_text_value</item>
+        <item name="android:colorControlNormal">@color/nova_graphite_emerald_text_value</item>
+        <item name="android:textColorHint">@color/nova_graphite_emerald_text_hint</item>
+        <item name="novaFocusFill">@color/nova_graphite_emerald_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_graphite_emerald_focus_stroke</item>
+        <item name="novaAccent">@color/nova_graphite_emerald_accent</item>
+        <item name="novaAccentDim">@color/nova_graphite_emerald_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_graphite_emerald_accent_on</item>
+        <item name="novaSeparator">@color/nova_graphite_emerald_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_graphite_emerald_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_graphite_emerald_group_to</item>
+        <item name="novaTextTitle">@color/nova_graphite_emerald_text_title</item>
+        <item name="novaTextValue">@color/nova_graphite_emerald_text_value</item>
+        <item name="novaTextHint">@color/nova_graphite_emerald_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_graphite_emerald_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_graphite_emerald_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_graphite_emerald_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_graphite_emerald_thumb_off</item>
+        <item name="novaIconTint">@color/nova_graphite_emerald_icon_tint</item>
+        <item name="novaCardFill">@color/nova_graphite_emerald_card_fill</item>
+        <item name="novaCardStroke">@color/nova_graphite_emerald_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_graphite_emerald_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_graphite_emerald_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_graphite_emerald_bg_top</item>
+        <item name="novaScreenMid">@color/nova_graphite_emerald_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_graphite_emerald_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_graphite_emerald_dialog_fill</item>
+    </style>
+
+    <style name="Theme.Nova.Settings.GraphiteRose" parent="Theme.Nova.Settings">
+        <item name="android:alertDialogTheme">@style/Theme.Nova.Dialog.GraphiteRose</item>
+        <item name="alertDialogTheme">@style/Theme.Nova.Dialog.GraphiteRose</item>
+        <item name="colorAccent">@color/nova_graphite_rose_accent</item>
+        <item name="android:colorAccent">@color/nova_graphite_rose_accent</item>
+        <item name="colorControlActivated">@color/nova_graphite_rose_accent</item>
+        <item name="android:colorControlActivated">@color/nova_graphite_rose_accent</item>
+        <item name="colorControlNormal">@color/nova_graphite_rose_text_value</item>
+        <item name="android:colorControlNormal">@color/nova_graphite_rose_text_value</item>
+        <item name="android:textColorHint">@color/nova_graphite_rose_text_hint</item>
+        <item name="novaFocusFill">@color/nova_graphite_rose_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_graphite_rose_focus_stroke</item>
+        <item name="novaAccent">@color/nova_graphite_rose_accent</item>
+        <item name="novaAccentDim">@color/nova_graphite_rose_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_graphite_rose_accent_on</item>
+        <item name="novaSeparator">@color/nova_graphite_rose_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_graphite_rose_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_graphite_rose_group_to</item>
+        <item name="novaTextTitle">@color/nova_graphite_rose_text_title</item>
+        <item name="novaTextValue">@color/nova_graphite_rose_text_value</item>
+        <item name="novaTextHint">@color/nova_graphite_rose_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_graphite_rose_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_graphite_rose_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_graphite_rose_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_graphite_rose_thumb_off</item>
+        <item name="novaIconTint">@color/nova_graphite_rose_icon_tint</item>
+        <item name="novaCardFill">@color/nova_graphite_rose_card_fill</item>
+        <item name="novaCardStroke">@color/nova_graphite_rose_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_graphite_rose_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_graphite_rose_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_graphite_rose_bg_top</item>
+        <item name="novaScreenMid">@color/nova_graphite_rose_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_graphite_rose_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_graphite_rose_dialog_fill</item>
+    </style>
+
     <style name="Theme.Nova.Dialog.Hue0" parent="android:Theme.Material.Dialog.Alert">
         <item name="android:windowBackground">@drawable/bg_nova_dialog</item>
         <item name="android:textColorPrimary">@color/nova_hue0_text_title</item>
@@ -4931,6 +5227,334 @@
         <item name="android:buttonBarNeutralButtonStyle">@style/Widget.Nova.DialogButton.Hue63</item>
     </style>
 
+    <style name="Theme.Nova.Dialog.LightGold" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_nova_dialog</item>
+        <item name="android:textColorPrimary">@color/nova_light_gold_text_title</item>
+        <item name="android:textColorSecondary">@color/nova_light_gold_text_value</item>
+        <item name="android:textColorAlertDialogListItem">@color/nova_light_gold_text_title</item>
+        <item name="android:colorAccent">@color/nova_light_gold_accent</item>
+        <item name="android:colorControlActivated">@color/nova_light_gold_accent</item>
+        <item name="android:colorControlNormal">@color/nova_light_gold_text_value</item>
+        <item name="android:windowMinWidthMajor">85%</item>
+        <item name="android:windowMinWidthMinor">92%</item>
+        <item name="novaDialogButton">@drawable/bg_nova_dialog_button</item>
+        <item name="novaDialogButtonPrimary">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="novaFocusFill">@color/nova_light_gold_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_light_gold_focus_stroke</item>
+        <item name="novaAccent">@color/nova_light_gold_accent</item>
+        <item name="novaAccentDim">@color/nova_light_gold_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_light_gold_accent_on</item>
+        <item name="novaSeparator">@color/nova_light_gold_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_light_gold_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_light_gold_group_to</item>
+        <item name="novaTextTitle">@color/nova_light_gold_text_title</item>
+        <item name="novaTextValue">@color/nova_light_gold_text_value</item>
+        <item name="novaTextHint">@color/nova_light_gold_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_light_gold_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_light_gold_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_light_gold_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_light_gold_thumb_off</item>
+        <item name="novaIconTint">@color/nova_light_gold_icon_tint</item>
+        <item name="novaCardFill">@color/nova_light_gold_card_fill</item>
+        <item name="novaCardStroke">@color/nova_light_gold_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_light_gold_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_light_gold_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_light_gold_bg_top</item>
+        <item name="novaScreenMid">@color/nova_light_gold_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_light_gold_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_light_gold_dialog_fill</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/Widget.Nova.DialogButtonPrimary.LightGold</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/Widget.Nova.DialogButton.LightGold</item>
+        <item name="android:buttonBarNeutralButtonStyle">@style/Widget.Nova.DialogButton.LightGold</item>
+    </style>
+
+    <style name="Theme.Nova.Dialog.LightBlue" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_nova_dialog</item>
+        <item name="android:textColorPrimary">@color/nova_light_blue_text_title</item>
+        <item name="android:textColorSecondary">@color/nova_light_blue_text_value</item>
+        <item name="android:textColorAlertDialogListItem">@color/nova_light_blue_text_title</item>
+        <item name="android:colorAccent">@color/nova_light_blue_accent</item>
+        <item name="android:colorControlActivated">@color/nova_light_blue_accent</item>
+        <item name="android:colorControlNormal">@color/nova_light_blue_text_value</item>
+        <item name="android:windowMinWidthMajor">85%</item>
+        <item name="android:windowMinWidthMinor">92%</item>
+        <item name="novaDialogButton">@drawable/bg_nova_dialog_button</item>
+        <item name="novaDialogButtonPrimary">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="novaFocusFill">@color/nova_light_blue_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_light_blue_focus_stroke</item>
+        <item name="novaAccent">@color/nova_light_blue_accent</item>
+        <item name="novaAccentDim">@color/nova_light_blue_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_light_blue_accent_on</item>
+        <item name="novaSeparator">@color/nova_light_blue_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_light_blue_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_light_blue_group_to</item>
+        <item name="novaTextTitle">@color/nova_light_blue_text_title</item>
+        <item name="novaTextValue">@color/nova_light_blue_text_value</item>
+        <item name="novaTextHint">@color/nova_light_blue_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_light_blue_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_light_blue_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_light_blue_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_light_blue_thumb_off</item>
+        <item name="novaIconTint">@color/nova_light_blue_icon_tint</item>
+        <item name="novaCardFill">@color/nova_light_blue_card_fill</item>
+        <item name="novaCardStroke">@color/nova_light_blue_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_light_blue_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_light_blue_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_light_blue_bg_top</item>
+        <item name="novaScreenMid">@color/nova_light_blue_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_light_blue_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_light_blue_dialog_fill</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/Widget.Nova.DialogButtonPrimary.LightBlue</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/Widget.Nova.DialogButton.LightBlue</item>
+        <item name="android:buttonBarNeutralButtonStyle">@style/Widget.Nova.DialogButton.LightBlue</item>
+    </style>
+
+    <style name="Theme.Nova.Dialog.LightEmerald" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_nova_dialog</item>
+        <item name="android:textColorPrimary">@color/nova_light_emerald_text_title</item>
+        <item name="android:textColorSecondary">@color/nova_light_emerald_text_value</item>
+        <item name="android:textColorAlertDialogListItem">@color/nova_light_emerald_text_title</item>
+        <item name="android:colorAccent">@color/nova_light_emerald_accent</item>
+        <item name="android:colorControlActivated">@color/nova_light_emerald_accent</item>
+        <item name="android:colorControlNormal">@color/nova_light_emerald_text_value</item>
+        <item name="android:windowMinWidthMajor">85%</item>
+        <item name="android:windowMinWidthMinor">92%</item>
+        <item name="novaDialogButton">@drawable/bg_nova_dialog_button</item>
+        <item name="novaDialogButtonPrimary">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="novaFocusFill">@color/nova_light_emerald_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_light_emerald_focus_stroke</item>
+        <item name="novaAccent">@color/nova_light_emerald_accent</item>
+        <item name="novaAccentDim">@color/nova_light_emerald_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_light_emerald_accent_on</item>
+        <item name="novaSeparator">@color/nova_light_emerald_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_light_emerald_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_light_emerald_group_to</item>
+        <item name="novaTextTitle">@color/nova_light_emerald_text_title</item>
+        <item name="novaTextValue">@color/nova_light_emerald_text_value</item>
+        <item name="novaTextHint">@color/nova_light_emerald_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_light_emerald_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_light_emerald_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_light_emerald_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_light_emerald_thumb_off</item>
+        <item name="novaIconTint">@color/nova_light_emerald_icon_tint</item>
+        <item name="novaCardFill">@color/nova_light_emerald_card_fill</item>
+        <item name="novaCardStroke">@color/nova_light_emerald_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_light_emerald_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_light_emerald_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_light_emerald_bg_top</item>
+        <item name="novaScreenMid">@color/nova_light_emerald_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_light_emerald_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_light_emerald_dialog_fill</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/Widget.Nova.DialogButtonPrimary.LightEmerald</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/Widget.Nova.DialogButton.LightEmerald</item>
+        <item name="android:buttonBarNeutralButtonStyle">@style/Widget.Nova.DialogButton.LightEmerald</item>
+    </style>
+
+    <style name="Theme.Nova.Dialog.LightViolet" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_nova_dialog</item>
+        <item name="android:textColorPrimary">@color/nova_light_violet_text_title</item>
+        <item name="android:textColorSecondary">@color/nova_light_violet_text_value</item>
+        <item name="android:textColorAlertDialogListItem">@color/nova_light_violet_text_title</item>
+        <item name="android:colorAccent">@color/nova_light_violet_accent</item>
+        <item name="android:colorControlActivated">@color/nova_light_violet_accent</item>
+        <item name="android:colorControlNormal">@color/nova_light_violet_text_value</item>
+        <item name="android:windowMinWidthMajor">85%</item>
+        <item name="android:windowMinWidthMinor">92%</item>
+        <item name="novaDialogButton">@drawable/bg_nova_dialog_button</item>
+        <item name="novaDialogButtonPrimary">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="novaFocusFill">@color/nova_light_violet_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_light_violet_focus_stroke</item>
+        <item name="novaAccent">@color/nova_light_violet_accent</item>
+        <item name="novaAccentDim">@color/nova_light_violet_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_light_violet_accent_on</item>
+        <item name="novaSeparator">@color/nova_light_violet_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_light_violet_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_light_violet_group_to</item>
+        <item name="novaTextTitle">@color/nova_light_violet_text_title</item>
+        <item name="novaTextValue">@color/nova_light_violet_text_value</item>
+        <item name="novaTextHint">@color/nova_light_violet_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_light_violet_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_light_violet_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_light_violet_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_light_violet_thumb_off</item>
+        <item name="novaIconTint">@color/nova_light_violet_icon_tint</item>
+        <item name="novaCardFill">@color/nova_light_violet_card_fill</item>
+        <item name="novaCardStroke">@color/nova_light_violet_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_light_violet_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_light_violet_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_light_violet_bg_top</item>
+        <item name="novaScreenMid">@color/nova_light_violet_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_light_violet_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_light_violet_dialog_fill</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/Widget.Nova.DialogButtonPrimary.LightViolet</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/Widget.Nova.DialogButton.LightViolet</item>
+        <item name="android:buttonBarNeutralButtonStyle">@style/Widget.Nova.DialogButton.LightViolet</item>
+    </style>
+
+    <style name="Theme.Nova.Dialog.MidnightGold" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_nova_dialog</item>
+        <item name="android:textColorPrimary">@color/nova_midnight_gold_text_title</item>
+        <item name="android:textColorSecondary">@color/nova_midnight_gold_text_value</item>
+        <item name="android:textColorAlertDialogListItem">@color/nova_midnight_gold_text_title</item>
+        <item name="android:colorAccent">@color/nova_midnight_gold_accent</item>
+        <item name="android:colorControlActivated">@color/nova_midnight_gold_accent</item>
+        <item name="android:colorControlNormal">@color/nova_midnight_gold_text_value</item>
+        <item name="android:windowMinWidthMajor">85%</item>
+        <item name="android:windowMinWidthMinor">92%</item>
+        <item name="novaDialogButton">@drawable/bg_nova_dialog_button</item>
+        <item name="novaDialogButtonPrimary">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="novaFocusFill">@color/nova_midnight_gold_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_midnight_gold_focus_stroke</item>
+        <item name="novaAccent">@color/nova_midnight_gold_accent</item>
+        <item name="novaAccentDim">@color/nova_midnight_gold_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_midnight_gold_accent_on</item>
+        <item name="novaSeparator">@color/nova_midnight_gold_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_midnight_gold_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_midnight_gold_group_to</item>
+        <item name="novaTextTitle">@color/nova_midnight_gold_text_title</item>
+        <item name="novaTextValue">@color/nova_midnight_gold_text_value</item>
+        <item name="novaTextHint">@color/nova_midnight_gold_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_midnight_gold_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_midnight_gold_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_midnight_gold_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_midnight_gold_thumb_off</item>
+        <item name="novaIconTint">@color/nova_midnight_gold_icon_tint</item>
+        <item name="novaCardFill">@color/nova_midnight_gold_card_fill</item>
+        <item name="novaCardStroke">@color/nova_midnight_gold_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_midnight_gold_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_midnight_gold_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_midnight_gold_bg_top</item>
+        <item name="novaScreenMid">@color/nova_midnight_gold_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_midnight_gold_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_midnight_gold_dialog_fill</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/Widget.Nova.DialogButtonPrimary.MidnightGold</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/Widget.Nova.DialogButton.MidnightGold</item>
+        <item name="android:buttonBarNeutralButtonStyle">@style/Widget.Nova.DialogButton.MidnightGold</item>
+    </style>
+
+    <style name="Theme.Nova.Dialog.MidnightCyan" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_nova_dialog</item>
+        <item name="android:textColorPrimary">@color/nova_midnight_cyan_text_title</item>
+        <item name="android:textColorSecondary">@color/nova_midnight_cyan_text_value</item>
+        <item name="android:textColorAlertDialogListItem">@color/nova_midnight_cyan_text_title</item>
+        <item name="android:colorAccent">@color/nova_midnight_cyan_accent</item>
+        <item name="android:colorControlActivated">@color/nova_midnight_cyan_accent</item>
+        <item name="android:colorControlNormal">@color/nova_midnight_cyan_text_value</item>
+        <item name="android:windowMinWidthMajor">85%</item>
+        <item name="android:windowMinWidthMinor">92%</item>
+        <item name="novaDialogButton">@drawable/bg_nova_dialog_button</item>
+        <item name="novaDialogButtonPrimary">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="novaFocusFill">@color/nova_midnight_cyan_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_midnight_cyan_focus_stroke</item>
+        <item name="novaAccent">@color/nova_midnight_cyan_accent</item>
+        <item name="novaAccentDim">@color/nova_midnight_cyan_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_midnight_cyan_accent_on</item>
+        <item name="novaSeparator">@color/nova_midnight_cyan_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_midnight_cyan_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_midnight_cyan_group_to</item>
+        <item name="novaTextTitle">@color/nova_midnight_cyan_text_title</item>
+        <item name="novaTextValue">@color/nova_midnight_cyan_text_value</item>
+        <item name="novaTextHint">@color/nova_midnight_cyan_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_midnight_cyan_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_midnight_cyan_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_midnight_cyan_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_midnight_cyan_thumb_off</item>
+        <item name="novaIconTint">@color/nova_midnight_cyan_icon_tint</item>
+        <item name="novaCardFill">@color/nova_midnight_cyan_card_fill</item>
+        <item name="novaCardStroke">@color/nova_midnight_cyan_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_midnight_cyan_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_midnight_cyan_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_midnight_cyan_bg_top</item>
+        <item name="novaScreenMid">@color/nova_midnight_cyan_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_midnight_cyan_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_midnight_cyan_dialog_fill</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/Widget.Nova.DialogButtonPrimary.MidnightCyan</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/Widget.Nova.DialogButton.MidnightCyan</item>
+        <item name="android:buttonBarNeutralButtonStyle">@style/Widget.Nova.DialogButton.MidnightCyan</item>
+    </style>
+
+    <style name="Theme.Nova.Dialog.GraphiteEmerald" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_nova_dialog</item>
+        <item name="android:textColorPrimary">@color/nova_graphite_emerald_text_title</item>
+        <item name="android:textColorSecondary">@color/nova_graphite_emerald_text_value</item>
+        <item name="android:textColorAlertDialogListItem">@color/nova_graphite_emerald_text_title</item>
+        <item name="android:colorAccent">@color/nova_graphite_emerald_accent</item>
+        <item name="android:colorControlActivated">@color/nova_graphite_emerald_accent</item>
+        <item name="android:colorControlNormal">@color/nova_graphite_emerald_text_value</item>
+        <item name="android:windowMinWidthMajor">85%</item>
+        <item name="android:windowMinWidthMinor">92%</item>
+        <item name="novaDialogButton">@drawable/bg_nova_dialog_button</item>
+        <item name="novaDialogButtonPrimary">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="novaFocusFill">@color/nova_graphite_emerald_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_graphite_emerald_focus_stroke</item>
+        <item name="novaAccent">@color/nova_graphite_emerald_accent</item>
+        <item name="novaAccentDim">@color/nova_graphite_emerald_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_graphite_emerald_accent_on</item>
+        <item name="novaSeparator">@color/nova_graphite_emerald_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_graphite_emerald_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_graphite_emerald_group_to</item>
+        <item name="novaTextTitle">@color/nova_graphite_emerald_text_title</item>
+        <item name="novaTextValue">@color/nova_graphite_emerald_text_value</item>
+        <item name="novaTextHint">@color/nova_graphite_emerald_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_graphite_emerald_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_graphite_emerald_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_graphite_emerald_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_graphite_emerald_thumb_off</item>
+        <item name="novaIconTint">@color/nova_graphite_emerald_icon_tint</item>
+        <item name="novaCardFill">@color/nova_graphite_emerald_card_fill</item>
+        <item name="novaCardStroke">@color/nova_graphite_emerald_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_graphite_emerald_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_graphite_emerald_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_graphite_emerald_bg_top</item>
+        <item name="novaScreenMid">@color/nova_graphite_emerald_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_graphite_emerald_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_graphite_emerald_dialog_fill</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/Widget.Nova.DialogButtonPrimary.GraphiteEmerald</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/Widget.Nova.DialogButton.GraphiteEmerald</item>
+        <item name="android:buttonBarNeutralButtonStyle">@style/Widget.Nova.DialogButton.GraphiteEmerald</item>
+    </style>
+
+    <style name="Theme.Nova.Dialog.GraphiteRose" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:windowBackground">@drawable/bg_nova_dialog</item>
+        <item name="android:textColorPrimary">@color/nova_graphite_rose_text_title</item>
+        <item name="android:textColorSecondary">@color/nova_graphite_rose_text_value</item>
+        <item name="android:textColorAlertDialogListItem">@color/nova_graphite_rose_text_title</item>
+        <item name="android:colorAccent">@color/nova_graphite_rose_accent</item>
+        <item name="android:colorControlActivated">@color/nova_graphite_rose_accent</item>
+        <item name="android:colorControlNormal">@color/nova_graphite_rose_text_value</item>
+        <item name="android:windowMinWidthMajor">85%</item>
+        <item name="android:windowMinWidthMinor">92%</item>
+        <item name="novaDialogButton">@drawable/bg_nova_dialog_button</item>
+        <item name="novaDialogButtonPrimary">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="novaFocusFill">@color/nova_graphite_rose_focus_fill</item>
+        <item name="novaFocusStroke">@color/nova_graphite_rose_focus_stroke</item>
+        <item name="novaAccent">@color/nova_graphite_rose_accent</item>
+        <item name="novaAccentDim">@color/nova_graphite_rose_accent_dim</item>
+        <item name="novaAccentOn">@color/nova_graphite_rose_accent_on</item>
+        <item name="novaSeparator">@color/nova_graphite_rose_separator</item>
+        <item name="novaTextGroupFrom">@color/nova_graphite_rose_group_from</item>
+        <item name="novaTextGroupTo">@color/nova_graphite_rose_group_to</item>
+        <item name="novaTextTitle">@color/nova_graphite_rose_text_title</item>
+        <item name="novaTextValue">@color/nova_graphite_rose_text_value</item>
+        <item name="novaTextHint">@color/nova_graphite_rose_text_hint</item>
+        <item name="novaSwitchOn">@color/nova_graphite_rose_switch_on</item>
+        <item name="novaSwitchOff">@color/nova_graphite_rose_switch_off</item>
+        <item name="novaSwitchThumbOn">@color/nova_graphite_rose_thumb_on</item>
+        <item name="novaSwitchThumbOff">@color/nova_graphite_rose_thumb_off</item>
+        <item name="novaIconTint">@color/nova_graphite_rose_icon_tint</item>
+        <item name="novaCardFill">@color/nova_graphite_rose_card_fill</item>
+        <item name="novaCardStroke">@color/nova_graphite_rose_card_stroke</item>
+        <item name="novaFieldFill">@color/nova_graphite_rose_field_fill</item>
+        <item name="novaFieldStroke">@color/nova_graphite_rose_field_stroke</item>
+        <item name="novaScreenTop">@color/nova_graphite_rose_bg_top</item>
+        <item name="novaScreenMid">@color/nova_graphite_rose_bg_mid</item>
+        <item name="novaScreenBottom">@color/nova_graphite_rose_bg_bot</item>
+        <item name="novaDialogFill">@color/nova_graphite_rose_dialog_fill</item>
+        <item name="android:buttonBarPositiveButtonStyle">@style/Widget.Nova.DialogButtonPrimary.GraphiteRose</item>
+        <item name="android:buttonBarNegativeButtonStyle">@style/Widget.Nova.DialogButton.GraphiteRose</item>
+        <item name="android:buttonBarNeutralButtonStyle">@style/Widget.Nova.DialogButton.GraphiteRose</item>
+    </style>
+
     <style name="Widget.Nova.DialogButton.Hue0" parent="android:Widget.Material.Button.Borderless">
         <item name="android:background">@drawable/bg_nova_dialog_button</item>
         <item name="android:backgroundTint">@color/nova_hue0_accent</item>
@@ -6209,5 +6833,165 @@
     <style name="Widget.Nova.DialogButtonPrimary.Hue63" parent="@style/Widget.Nova.DialogButton.Hue63">
         <item name="android:background">@drawable/bg_nova_dialog_button_primary</item>
         <item name="android:textColor">@color/nova_hue63_accent_on</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButton.LightGold" parent="android:Widget.Material.Button.Borderless">
+        <item name="android:background">@drawable/bg_nova_dialog_button</item>
+        <item name="android:backgroundTint">@color/nova_light_gold_accent</item>
+        <item name="android:backgroundTintMode">src_in</item>
+        <item name="android:textColor">@color/nova_light_gold_accent</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:layout_marginStart">8dp</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButtonPrimary.LightGold" parent="@style/Widget.Nova.DialogButton.LightGold">
+        <item name="android:background">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="android:textColor">@color/nova_light_gold_accent_on</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButton.LightBlue" parent="android:Widget.Material.Button.Borderless">
+        <item name="android:background">@drawable/bg_nova_dialog_button</item>
+        <item name="android:backgroundTint">@color/nova_light_blue_accent</item>
+        <item name="android:backgroundTintMode">src_in</item>
+        <item name="android:textColor">@color/nova_light_blue_accent</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:layout_marginStart">8dp</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButtonPrimary.LightBlue" parent="@style/Widget.Nova.DialogButton.LightBlue">
+        <item name="android:background">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="android:textColor">@color/nova_light_blue_accent_on</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButton.LightEmerald" parent="android:Widget.Material.Button.Borderless">
+        <item name="android:background">@drawable/bg_nova_dialog_button</item>
+        <item name="android:backgroundTint">@color/nova_light_emerald_accent</item>
+        <item name="android:backgroundTintMode">src_in</item>
+        <item name="android:textColor">@color/nova_light_emerald_accent</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:layout_marginStart">8dp</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButtonPrimary.LightEmerald" parent="@style/Widget.Nova.DialogButton.LightEmerald">
+        <item name="android:background">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="android:textColor">@color/nova_light_emerald_accent_on</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButton.LightViolet" parent="android:Widget.Material.Button.Borderless">
+        <item name="android:background">@drawable/bg_nova_dialog_button</item>
+        <item name="android:backgroundTint">@color/nova_light_violet_accent</item>
+        <item name="android:backgroundTintMode">src_in</item>
+        <item name="android:textColor">@color/nova_light_violet_accent</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:layout_marginStart">8dp</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButtonPrimary.LightViolet" parent="@style/Widget.Nova.DialogButton.LightViolet">
+        <item name="android:background">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="android:textColor">@color/nova_light_violet_accent_on</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButton.MidnightGold" parent="android:Widget.Material.Button.Borderless">
+        <item name="android:background">@drawable/bg_nova_dialog_button</item>
+        <item name="android:backgroundTint">@color/nova_midnight_gold_accent</item>
+        <item name="android:backgroundTintMode">src_in</item>
+        <item name="android:textColor">@color/nova_midnight_gold_accent</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:layout_marginStart">8dp</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButtonPrimary.MidnightGold" parent="@style/Widget.Nova.DialogButton.MidnightGold">
+        <item name="android:background">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="android:textColor">@color/nova_midnight_gold_accent_on</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButton.MidnightCyan" parent="android:Widget.Material.Button.Borderless">
+        <item name="android:background">@drawable/bg_nova_dialog_button</item>
+        <item name="android:backgroundTint">@color/nova_midnight_cyan_accent</item>
+        <item name="android:backgroundTintMode">src_in</item>
+        <item name="android:textColor">@color/nova_midnight_cyan_accent</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:layout_marginStart">8dp</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButtonPrimary.MidnightCyan" parent="@style/Widget.Nova.DialogButton.MidnightCyan">
+        <item name="android:background">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="android:textColor">@color/nova_midnight_cyan_accent_on</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButton.GraphiteEmerald" parent="android:Widget.Material.Button.Borderless">
+        <item name="android:background">@drawable/bg_nova_dialog_button</item>
+        <item name="android:backgroundTint">@color/nova_graphite_emerald_accent</item>
+        <item name="android:backgroundTintMode">src_in</item>
+        <item name="android:textColor">@color/nova_graphite_emerald_accent</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:layout_marginStart">8dp</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButtonPrimary.GraphiteEmerald" parent="@style/Widget.Nova.DialogButton.GraphiteEmerald">
+        <item name="android:background">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="android:textColor">@color/nova_graphite_emerald_accent_on</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButton.GraphiteRose" parent="android:Widget.Material.Button.Borderless">
+        <item name="android:background">@drawable/bg_nova_dialog_button</item>
+        <item name="android:backgroundTint">@color/nova_graphite_rose_accent</item>
+        <item name="android:backgroundTintMode">src_in</item>
+        <item name="android:textColor">@color/nova_graphite_rose_accent</item>
+        <item name="android:textAllCaps">false</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:minWidth">48dp</item>
+        <item name="android:minHeight">44dp</item>
+        <item name="android:paddingLeft">10dp</item>
+        <item name="android:paddingRight">10dp</item>
+        <item name="android:layout_marginStart">8dp</item>
+    </style>
+
+    <style name="Widget.Nova.DialogButtonPrimary.GraphiteRose" parent="@style/Widget.Nova.DialogButton.GraphiteRose">
+        <item name="android:background">@drawable/bg_nova_dialog_button_primary</item>
+        <item name="android:textColor">@color/nova_graphite_rose_accent_on</item>
     </style>
 </resources>

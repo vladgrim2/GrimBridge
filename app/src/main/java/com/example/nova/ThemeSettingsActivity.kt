@@ -73,6 +73,7 @@ class ThemeSettingsActivity : AppCompatActivity() {
         scroll = findViewById(R.id.sv_theme_scroll)
         liveHue = NovaAppearance.hue(this)
 
+        buildPresetThemes()
         buildTiles()
         buildSliders()
 
@@ -109,6 +110,77 @@ class ThemeSettingsActivity : AppCompatActivity() {
     }
 
     // ------------------------------------------------------------------ плитки
+
+    private fun buildPresetThemes() {
+        val grid = findViewById<GridLayout>(R.id.gl_custom_themes) ?: return
+        grid.removeAllViews()
+        data class PresetOption(val key: String, val title: String, val bgColor: Int, val accentColor: Int)
+        val presets = listOf(
+            PresetOption("", "OLED · Своя", 0xFF000000.toInt(), NovaHueThemes.ACCENTS[liveHue]),
+            PresetOption("light_gold", "Белая · Янтарь", 0xFFF4F5F7.toInt(), 0xFFD97706.toInt()),
+            PresetOption("light_blue", "Белая · Кобальт", 0xFFF4F5F7.toInt(), 0xFF2563EB.toInt()),
+            PresetOption("light_emerald", "Белая · Изумруд", 0xFFF4F5F7.toInt(), 0xFF059669.toInt()),
+            PresetOption("light_violet", "Белая · Фиолет", 0xFFF4F5F7.toInt(), 0xFF7C3AED.toInt()),
+            PresetOption("midnight_gold", "Полночь · Золото", 0xFF0B1120.toInt(), 0xFFEAB308.toInt()),
+            PresetOption("midnight_cyan", "Полночь · Неон", 0xFF0B1120.toInt(), 0xFF38BDF8.toInt()),
+            PresetOption("graphite_emerald", "Графит · Изумруд", 0xFF121215.toInt(), 0xFF10B981.toInt()),
+            PresetOption("graphite_rose", "Графит · Рубин", 0xFF121215.toInt(), 0xFFF43F5E.toInt()),
+        )
+        val currentCustom = NovaAppearance.customTheme(this)
+        val d = resources.displayMetrics.density
+        val gap = (4 * d).toInt()
+        val accent = NovaTheme.color(this, R.attr.novaAccent)
+        val borderDefault = NovaTheme.color(this, R.attr.novaCardStroke)
+        val titleColor = NovaTheme.color(this, R.attr.novaTextTitle)
+        presets.forEachIndexed { index, item ->
+            val selected = currentCustom == item.key
+            val card = LinearLayout(this).apply {
+                orientation = LinearLayout.HORIZONTAL
+                gravity = android.view.Gravity.CENTER_VERTICAL
+                isClickable = true
+                isFocusable = true
+                setPadding((8 * d).toInt(), (10 * d).toInt(), (8 * d).toInt(), (10 * d).toInt())
+                background = android.graphics.drawable.GradientDrawable().apply {
+                    setColor(NovaTheme.color(this@ThemeSettingsActivity, R.attr.novaFieldFill))
+                    cornerRadius = 10 * d
+                    setStroke((if (selected) 2 * d else 1 * d).toInt(), if (selected) accent else borderDefault)
+                }
+                layoutParams = GridLayout.LayoutParams(
+                    GridLayout.spec(index / COLUMNS),
+                    GridLayout.spec(index % COLUMNS, 1f),
+                ).apply {
+                    width = 0
+                    setMargins(gap, gap, gap, gap)
+                }
+                setOnClickListener {
+                    if (NovaAppearance.customTheme(this@ThemeSettingsActivity) != item.key) {
+                        NovaAppearance.setCustomTheme(this@ThemeSettingsActivity, item.key)
+                        savedScrollY = scroll.scrollY
+                        recreate()
+                    }
+                }
+            }
+            val swatch = View(this).apply {
+                val sz = (18 * d).toInt()
+                layoutParams = LinearLayout.LayoutParams(sz, sz).apply { marginEnd = (6 * d).toInt() }
+                background = android.graphics.drawable.GradientDrawable().apply {
+                    shape = android.graphics.drawable.GradientDrawable.OVAL
+                    setColor(item.bgColor)
+                    setStroke((3 * d).toInt(), item.accentColor)
+                }
+            }
+            val label = TextView(this).apply {
+                text = item.title
+                textSize = 11.5f
+                maxLines = 2
+                setTextColor(titleColor)
+                if (selected) setTypeface(null, android.graphics.Typeface.BOLD)
+            }
+            card.addView(swatch)
+            card.addView(label)
+            grid.addView(card)
+        }
+    }
 
     private fun buildTiles() {
         val grid = findViewById<GridLayout>(R.id.gl_textures)
@@ -318,7 +390,8 @@ class ThemeSettingsActivity : AppCompatActivity() {
 
     /** Записывает оттенок и пересоздаёт экран, сохранив позицию прокрутки. */
     private fun commitHueAndRecreate() {
-        if (!hasHueChange()) return
+        if (!hasHueChange() && NovaAppearance.customTheme(this).isEmpty()) return
+        NovaAppearance.setCustomTheme(this, "")
         NovaAppearance.setHue(this, liveHue)
         LogManager.log("Оформление: оттенок $liveHue (${NovaAppearanceUi.hueName(liveHue)}).")
         savedScrollY = scroll.scrollY
@@ -326,12 +399,14 @@ class ThemeSettingsActivity : AppCompatActivity() {
     }
 
     private fun resetToDefaults() {
+        val hadCustom = NovaAppearance.customTheme(this).isNotEmpty()
+        NovaAppearance.setCustomTheme(this, "")
         NovaAppearance.setBrightness(this, NovaAppearance.BRIGHTNESS_DEFAULT)
         NovaAppearance.setSaturation(this, NovaAppearance.SATURATION_DEFAULT)
         NovaAppearance.setSpeed(this, NovaAppearance.SPEED_DEFAULT)
-        NovaAppearance.setRandomOnConnect(this, true)
+        NovaAppearance.setRandomOnConnect(this, false)
         LogManager.log("Оформление: ползунки возвращены к умолчаниям.")
-        val hueChanges = NovaAppearance.hue(this) != NovaAppearance.DEFAULT_HUE
+        val hueChanges = NovaAppearance.hue(this) != NovaAppearance.DEFAULT_HUE || hadCustom
         liveHue = NovaAppearance.DEFAULT_HUE
         if (hueChanges) {
             NovaAppearance.setHue(this, NovaAppearance.DEFAULT_HUE)

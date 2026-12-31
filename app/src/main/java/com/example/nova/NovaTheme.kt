@@ -76,7 +76,11 @@ object NovaTheme {
      */
     val ORDER: List<Option> = List(NovaAppearance.HUE_COUNT) { index ->
         Option("hue$index", "hue$index", NovaHueThemes.SETTINGS[index], "")
+    } + NovaHueThemes.CUSTOM_STYLES.map { (key, styleRes) ->
+        Option(key, key, styleRes, "")
     }
+
+    fun isLightTheme(context: Context): Boolean = current(context) in NovaHueThemes.LIGHT_KEYS
 
     fun optionFor(key: String): Option =
         ORDER.firstOrNull { it.key == key } ?: ORDER[NovaAppearance.DEFAULT_HUE]
@@ -192,6 +196,11 @@ object NovaTheme {
         androidx.core.view.WindowCompat.setDecorFitsSystemWindows(window, false)
         window.statusBarColor = android.graphics.Color.TRANSPARENT
         window.navigationBarColor = android.graphics.Color.TRANSPARENT
+        val isLight = isLightTheme(activity)
+        androidx.core.view.WindowCompat.getInsetsController(window, window.decorView)?.apply {
+            isAppearanceLightStatusBars = isLight
+            isAppearanceLightNavigationBars = isLight
+        }
         // Слушатель ставится **сразу**, а не посылкой на следующий кадр.
         //
         // Посылка стоила заметного глазу рывка: первый кадр экран рисовался во всю

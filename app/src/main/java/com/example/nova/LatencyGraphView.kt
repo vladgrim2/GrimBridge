@@ -660,10 +660,10 @@ class LatencyGraphView @JvmOverloads constructor(
          * выжигали глаз; здесь та же семантика, но светимость даёт сияние под
          * линией, а не сам цвет.
          */
-        private val COLOR_GOOD = Color.parseColor("#3FD9A0")
-        private val COLOR_FAIR = Color.parseColor("#D9A55C")
-        private val COLOR_POOR = Color.parseColor("#D96A78")
-        private val COLOR_IDLE = Color.parseColor("#5A6B7A")
+        private val COLOR_GOOD = Color.parseColor("#10B981")
+        private val COLOR_FAIR = Color.parseColor("#D97706")
+        private val COLOR_POOR = Color.parseColor("#EF4444")
+        private val COLOR_IDLE = Color.parseColor("#64748B")
 
         /**
          * Шкала качества — общая для всех тем, и это решение владельца.

@@ -47,6 +47,7 @@ object NovaAppearance {
     // Keep the stored toggle so an explicit opt-out survives the event change.
     private const val KEY_RANDOM = "random_texture_on_start"
     private const val KEY_LAST_CONNECTION = "texture_connection_at"
+    private const val KEY_CUSTOM_THEME = "custom_theme"
 
     /**
      * Фактура поверхности.
@@ -145,8 +146,20 @@ object NovaAppearance {
 
     fun randomOnConnect(context: Context): Boolean = prefs(context).getBoolean(KEY_RANDOM, false)
 
-    /** Ключ темы оттенка (`hue30`) — им пользуются зеркало уведомления и виджет. */
-    fun storedThemeKey(context: Context): String = "hue${hue(context)}"
+    fun customTheme(context: Context): String = prefs(context).getString(KEY_CUSTOM_THEME, "").orEmpty()
+
+    fun setCustomTheme(context: Context, key: String) {
+        prefs(context).edit().putString(KEY_CUSTOM_THEME, key).commit()
+        val stored = storedThemeKey(context)
+        NovaNotificationPalette.onThemeStored(context, stored)
+        runCatching { NovaWidgetProvider.refreshAll(context.applicationContext) }
+    }
+
+    /** Ключ темы оттенка (`hue8`) или кастомной темы (`light_gold` и т.д.). */
+    fun storedThemeKey(context: Context): String {
+        val custom = customTheme(context)
+        return if (custom.isNotEmpty() && custom in NovaHueThemes.CUSTOM_STYLES) custom else "hue${hue(context)}"
+    }
 
     /**
      * Цвет, которым красится фактура: оттенок плюс насыщенность. Яркость сюда не
