@@ -18,9 +18,11 @@
 ## Скриншоты
 
 <p align="center">
-  <img src="docs/assets/main_oled.jpg" width="260" alt="Главный экран GrimBridge" />
+  <img src="docs/assets/main_oled.jpg" width="230" alt="GrimBridge OLED Чёрно-золотая тема" />
   &nbsp;&nbsp;
-  <img src="docs/assets/settings_oled.jpg" width="260" alt="Настройки GrimBridge в чёрно-золотом OLED-стиле" />
+  <img src="docs/assets/main_light.jpg" width="230" alt="GrimBridge Белая тема" />
+  &nbsp;&nbsp;
+  <img src="docs/assets/settings_oled.jpg" width="230" alt="Настройки GrimBridge" />
 </p>
 
 ---
